@@ -111,6 +111,7 @@
     polkit_gnome
     rsclock
     gcc # voidbox
+    python3
     nautilus
     # android-studio
     wget
