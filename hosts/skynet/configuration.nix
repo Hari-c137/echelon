@@ -74,6 +74,11 @@
     ];
   };
 
+  programs.nix-ld = {
+    enable = true;
+    libraries = pkgs.steam-run.args.multiPkgs pkgs;
+  };
+
   fonts.packages = with pkgs; [
     nerd-fonts.iosevka
   ];
@@ -141,7 +146,7 @@
     fuzzel # remove
     unzip # nonfreerepo
     curl
-    heroic # gaming
+    # heroic # gaming
     pwvucontrol # audio
   ];
 

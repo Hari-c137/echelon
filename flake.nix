@@ -4,6 +4,7 @@
     amane,
     nixpkgs,
     nixos-generators,
+    recomplauncher,
     nix-cachyos-kernel,
     rust-overlay,
     home-manager,
@@ -93,6 +94,9 @@
     wakatime-ls = {
       url = "github:mrnossiom/wakatime-ls";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+    recomplauncher = {
+      url = "github:elripalda/RecompLauncher";
     };
     noctalia-v5 = {
       url = "github:noctalia-dev/noctalia-shell/";
