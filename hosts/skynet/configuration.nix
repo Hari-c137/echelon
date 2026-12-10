@@ -111,6 +111,8 @@
     (lib.hiPrio pkgs.uutils-coreutils-noprefix) # what could go wrong..?
     wl-clipboard
     usbutils
+    icu
+    xxhash
     # imhex
     gitu
     polkit_gnome
@@ -120,6 +122,7 @@
     nautilus
     # android-studio
     wget
+    recomplauncher-unwrapped
     jdk21
     foot
     fastfetch
