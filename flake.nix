@@ -69,9 +69,9 @@
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    ewm = {
-      url = "https://codeberg.org/ezemtsov/ewm/archive/master.tar.gz";
-    };
+    # ewm = {
+    #   url = "https://codeberg.org/ezemtsov/ewm/archive/master.tar.gz";
+    # };
     amane = {
       url = "github:MystiaFin/amane";
       inputs.nixpkgs.follows = "nixpkgs";
