@@ -43,6 +43,7 @@
   };
 
   services.displayManager.ly.enable = true;
+  services.gvfs.enable = true;
   programs.kdeconnect.enable = true;
 
   security.polkit.enable = true;
@@ -76,7 +77,12 @@
 
   programs.nix-ld = {
     enable = true;
-    libraries = pkgs.steam-run.args.multiPkgs pkgs;
+    libraries =
+      (pkgs.steam-run.args.multiPkgs pkgs)
+      ++ [
+        pkgs.libgcrypt
+        pkgs.pkgsi686Linux.libgcrypt
+      ];
   };
 
   fonts.packages = with pkgs; [
@@ -135,6 +141,7 @@
     ncdu
     scrcpy
     android-tools
+    graphite
     qtscrcpy
     # spacetimedb
     pkgs.kdePackages.qttools
@@ -143,7 +150,7 @@
     nph
     microfetch
     gnumake
-    nvtopPackages.amd
+    nvtop
     cmake
     rustdesk-flutter
     fuzzel # remove

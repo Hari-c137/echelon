@@ -6,6 +6,7 @@
     nixos-generators,
     recomplauncher,
     nix-cachyos-kernel,
+    luciole,
     rust-overlay,
     home-manager,
     ...
@@ -90,6 +91,9 @@
     niri-flake = {
       url = "github:sodiboo/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+    luciole = {
+      url = "github:noctalia-dev/luciole";
     };
     wakatime-ls = {
       url = "github:mrnossiom/wakatime-ls";
