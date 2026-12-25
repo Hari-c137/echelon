@@ -25,6 +25,17 @@
     };
   };
 
+  networking.nameservers = [
+    "1.1.1.1#cloudflare-dns.com"
+  ];
+
+  services.resolved = {
+    enable = true;
+    dnssec = "true";
+    domains = ["~."];
+    dnsovertls = "true";
+  };
+
   hardware.bluetooth.enable = true;
 
   time.timeZone = "Asia/Kolkata";
